@@ -3,69 +3,216 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Academic and creative portfolio of Madia Hossain Riya, Law student, aspiring lawyer and photographer.">
-<title>Madia Hossain Riya | Academic Portfolio</title>
+<title>Madia Hossain Riya | Portfolio</title>
 <style>
-:root{--ink:#202b36;--muted:#68737d;--cream:#f7f5f0;--paper:#fff;--accent:#9b7653;--line:#e8e2d9;--soft:#eee8df}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.65}
-a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
-header{position:sticky;top:0;background:rgba(247,245,240,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:5}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:17px 0}.brand{font-size:17px;font-weight:bold;letter-spacing:.04em}.navlinks{display:flex;gap:20px;flex-wrap:wrap;font:12px Arial,sans-serif;color:var(--muted)}.navlinks a:hover{color:var(--accent)}
-.hero{padding:82px 0 76px;display:grid;grid-template-columns:1.35fr .65fr;gap:55px;align-items:center}
-.eyebrow{font:11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.22em;color:var(--accent);font-weight:bold}
-h1{font-size:clamp(42px,7vw,76px);line-height:1.04;font-weight:normal;margin:18px 0}.role{font:15px Arial,sans-serif;letter-spacing:.06em;color:var(--muted)}.tagline{font-size:20px;font-style:italic;margin:27px 0;color:#46515b;max-width:620px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:12px 20px;border:1px solid var(--ink);font:12px Arial,sans-serif;letter-spacing:.05em}.btn.primary{background:var(--ink);color:white}.btn:hover{opacity:.82}
-.profile{aspect-ratio:4/5;border:1px solid #d8cfc3;background:#eee8df;overflow:hidden;padding:0}.profile img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 38%}
-section{padding:66px 0;border-top:1px solid var(--line)}.section-head{display:flex;align-items:baseline;gap:18px;margin-bottom:28px}.num{font:11px Arial,sans-serif;color:var(--accent);letter-spacing:.1em}.section-head h2{font-size:31px;font-weight:normal;margin:0}.lead{font-size:18px;max-width:850px}.muted{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:var(--paper);border:1px solid var(--line);padding:24px}.card h3{font-size:19px;font-weight:normal;margin:0 0 6px}.meta{font:11px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}.card p{margin:8px 0 0;color:var(--muted);font-size:15px}
-.edu{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid var(--line)}.edu:last-child{border-bottom:0}.year{font:12px Arial,sans-serif;color:var(--accent)}
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.skillbox{background:var(--paper);border:1px solid var(--line);padding:22px}.skillbox h3{font-size:18px;font-weight:normal;margin:0 0 12px}.pills{display:flex;gap:8px;flex-wrap:wrap}.pill{font:12px Arial,sans-serif;background:var(--soft);padding:7px 10px;color:#4d5962}
-.quote{font-size:25px;font-style:italic;max-width:800px;color:#48535c}.contact{display:flex;gap:20px;flex-wrap:wrap;margin-top:20px}.contact a{border-bottom:1px solid var(--accent);padding-bottom:3px}
-footer{padding:28px 0;color:var(--muted);font:11px Arial,sans-serif;letter-spacing:.05em;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding:55px 0}.profile{max-width:300px;aspect-ratio:5/3}.grid,.skills{grid-template-columns:1fr}.edu{grid-template-columns:1fr;gap:4px}.nav{align-items:flex-start;flex-direction:column}.navlinks{gap:12px}.section-head h2{font-size:27px}}
+:root {
+  --navy:#202b3b;
+  --cream:#f7f5f0;
+  --gold:#a17b55;
+  --muted:#68737d;
+}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--navy);font-family:Arial,sans-serif;line-height:1.7}
+header{position:sticky;top:0;background:rgba(247,245,240,.97);backdrop-filter:blur(10px);border-bottom:1px solid #ddd;z-index:10;padding:16px 5%}
+.nav{max-width:1150px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.brand{font-family:Georgia,serif;font-size:22px;font-weight:bold}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{font-size:13px;text-decoration:none;color:var(--navy);font-weight:bold}
+nav a:hover{color:var(--gold)}
+.container{max-width:1100px;margin:auto;padding:65px 25px}
+.hero{min-height:620px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px}
+.eyebrow{color:var(--gold);font-weight:bold;letter-spacing:3px;font-size:12px}
+h1{font:normal clamp(42px,7vw,76px)/1.1 Georgia,serif;margin:20px 0}
+h2{font:normal 36px Georgia,serif;margin:0 0 25px}
+h3{margin-bottom:8px}
+.role{font-size:18px;color:var(--muted);letter-spacing:1px}
+.quote{font:italic 25px Georgia,serif;color:#59616b;margin:28px 0}
+p{color:#58616b}
+.profile{width:100%;max-width:380px;aspect-ratio:4/5;object-fit:cover;border:7px solid white;box-shadow:0 15px 40px #0002;border-radius:4px}
+.btn{display:inline-block;background:var(--navy);color:white;text-decoration:none;padding:13px 23px;margin:10px 8px 10px 0;font-size:13px}
+.btn.outline{background:transparent;color:var(--navy);border:1px solid var(--navy)}
+section{scroll-margin-top:90px}
+.section-head{margin-bottom:28px}
+.card{background:white;padding:25px;border:1px solid #e5e2dc;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.tag{display:inline-block;background:#eee9e1;padding:5px 12px;margin:4px;border-radius:20px;font-size:13px}
+footer{text-align:center;padding:30px;background:var(--navy);color:white}
+footer p{color:#ddd}
+@media(max-width:760px){
+ .hero{grid-template-columns:1fr;padding-top:40px}
+ .profile{max-width:300px}
+ .grid{grid-template-columns:1fr}
+ nav{gap:12px}
+ nav a{font-size:11px}
+ h1{font-size:48px}
+ .container{padding:45px 20px}
+}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#home">MADIA HOSSAIN RIYA</a><nav class="navlinks"><a href="#about">ABOUT</a><a href="#education">EDUCATION</a><a href="#experience">EXPERIENCE</a><a href="#skills">SKILLS</a><a href="#activities">ACTIVITIES</a><a href="#contact">CONTACT</a></nav></div></header>
-<main class="wrap">
-<div class="hero" id="home">
-<div><div class="eyebrow">Academic · Legal · Creative Portfolio</div><h1>Madia Hossain<br>Riya</h1><div class="role">LAW STUDENT &nbsp;|&nbsp; ASPIRING LAWYER &nbsp;|&nbsp; PHOTOGRAPHER</div><p class="tagline">Learning with purpose. Creating with passion. Growing with confidence.</p><p class="muted">A third-year Law student at Daffodil International University with an interest in legal research, photography, event coverage and creative communication.</p><div class="actions"><a class="btn primary" href="Madia_Hossain_Riya_CV.pdf" download>DOWNLOAD RESUME ↓</a><a class="btn" href="#contact">GET IN TOUCH</a></div></div>
-<div class="profile"><img src="madia-profile.jpg" alt="Madia Hossain Riya, law student and photographer"></div>
+
+<header>
+<div class="nav">
+<div class="brand">MADIA HOSSAIN RIYA</div>
+<nav>
+<a href="#home">HOME</a>
+<a href="#about">ABOUT ME</a>
+<a href="#academic">ACADEMIC INFORMATION</a>
+<a href="#career">CAREER MAPPING</a>
+<a href="#achievements">ACHIEVEMENTS & CERTIFICATES</a>
+<a href="#resume">RESUME</a>
+</nav>
 </div>
+</header>
 
-<section id="about"><div class="section-head"><span class="num">01 /</span><h2>About Me</h2></div>
-<p class="lead">I am Madia Hossain Riya, a Bangladeshi law student currently studying in the Department of Law at Daffodil International University. I am in my third year of study and interested in legal principles, research, critical thinking, debate and public speaking.</p>
-<p class="muted">Alongside my academic journey, I have a deep passion for photography and visual storytelling. I enjoy capturing real moments, documenting events and expressing creativity through photographs and videos. I believe law and creativity can exist together, and I hope to build a career that reflects both my professional ambition and creative identity.</p>
+<main>
+<section class="container hero" id="home">
+<div>
+<div class="eyebrow">ACADEMIC · LEGAL · CREATIVE PORTFOLIO</div>
+<h1>Madia Hossain Riya</h1>
+<div class="role">LAW STUDENT | ASPIRING LAWYER | PHOTOGRAPHER</div>
+<div class="quote">Learning with purpose. Creating with passion. Growing with confidence.</div>
+<p>A third-year Law student at Daffodil International University with an interest in legal research, photography, event coverage and creative communication.</p>
+<a class="btn" href="Madia_Hossain_Riya_CV.pdf" target="_blank">DOWNLOAD RESUME ↓</a>
+<a class="btn outline" href="mailto:madiahossain964@gmail.com">GET IN TOUCH</a>
+</div>
+<div>
+<img class="profile" src="madia-profile.jpg" alt="Madia Hossain Riya">
+</div>
 </section>
 
-<section id="education"><div class="section-head"><span class="num">02 /</span><h2>Education</h2></div>
-<div class="edu"><div class="year">CURRENT · 3RD YEAR</div><div><h3>Bachelor of Laws (LL.B.)</h3><strong>Daffodil International University</strong><div class="muted">Department of Law</div></div></div>
-<div class="edu"><div class="year">2022</div><div><h3>Higher Secondary Certificate (HSC)</h3><strong>Shamsul Haque Khan School &amp; College</strong></div></div>
-<div class="edu"><div class="year">2020</div><div><h3>Secondary School Certificate (SSC)</h3><strong>Shamsul Haque Khan School &amp; College</strong></div></div>
+<section class="container" id="about">
+<div class="section-head">
+<div class="eyebrow">01 — INTRODUCTION</div>
+<h2>About Me</h2>
+</div>
+<div class="card">
+<p>Hello! I am Madia Hossain Riya, a Bangladeshi Law student currently studying at Daffodil International University. I am in my third year of study and interested in legal principles, academic research and professional development.</p>
+<p>Alongside my academic journey, I have a deep passion for photography and visual storytelling. I enjoy capturing real moments, documenting events and expressing creativity through photographs and videos.</p>
+<p>I believe in continuous learning, teamwork, communication and personal growth.</p>
+</div>
 </section>
 
-<section id="experience"><div class="section-head"><span class="num">03 /</span><h2>Experience</h2></div>
-<div class="card"><div class="meta">6 Months · Administrative Support</div><h3>Administrative Support &amp; Data Entry</h3><strong>University Transport Office</strong><p>Assisted with administrative and office-related tasks; supported data entry and information management using Microsoft Excel; helped organise and maintain records; and developed practical experience in office communication and coordination.</p></div>
+<section class="container" id="academic">
+<div class="section-head">
+<div class="eyebrow">02 — EDUCATION</div>
+<h2>Academic Information</h2>
+</div>
+<div class="card">
+<h3>Bachelor of Laws (LL.B.)</h3>
+<p><strong>Daffodil International University</strong><br>Department of Law | Currently in 3rd Year</p>
+</div>
+<div class="grid">
+<div class="card">
+<h3>Higher Secondary Certificate (HSC)</h3>
+<p>Shamsul Haque Khan School & College</p>
+<p>Passing Year: 2022</p>
+</div>
+<div class="card">
+<h3>Secondary School Certificate (SSC)</h3>
+<p>Shamsul Haque Khan School & College</p>
+<p>Passing Year: 2020</p>
+</div>
+</div>
 </section>
 
-<section id="skills"><div class="section-head"><span class="num">04 /</span><h2>Skills &amp; Expertise</h2></div>
-<div class="skills">
-<div class="skillbox"><h3>Technical Skills</h3><div class="pills"><span class="pill">Microsoft Excel</span><span class="pill">Data Entry</span><span class="pill">Data Management</span><span class="pill">Canva</span><span class="pill">Graphic Design</span><span class="pill">Video Editing</span><span class="pill">Content Writing</span><span class="pill">Copywriting</span><span class="pill">Social Media Marketing</span></div></div>
-<div class="skillbox"><h3>Creative Skills</h3><div class="pills"><span class="pill">Photography</span><span class="pill">Event Photography</span><span class="pill">Videography</span><span class="pill">Visual Storytelling</span></div></div>
-<div class="skillbox"><h3>Professional Skills</h3><div class="pills"><span class="pill">Legal Research</span><span class="pill">Debate</span><span class="pill">Critical Thinking</span><span class="pill">Public Speaking</span><span class="pill">Communication</span><span class="pill">Teamwork</span><span class="pill">Problem Solving</span><span class="pill">Time Management</span></div></div>
-</div></section>
-
-<section id="activities"><div class="section-head"><span class="num">05 /</span><h2>Membership &amp; Activities</h2></div>
-<div class="card"><div class="meta">Member</div><h3>Daffodil International University Model United Nations Association (DIUMUNA)</h3><p>Interested in diplomacy, international relations and global affairs. Through this academic platform, I aim to develop research, negotiation, debate, public speaking and teamwork skills.</p></div>
+<section class="container" id="career">
+<div class="section-head">
+<div class="eyebrow">03 — FUTURE VISION</div>
+<h2>Career Mapping</h2>
+</div>
+<div class="grid">
+<div class="card">
+<h3>Legal Career</h3>
+<p>My ambition is to become a knowledgeable, ethical and successful lawyer through continuous learning and professional development.</p>
+</div>
+<div class="card">
+<h3>Photography & Creative Media</h3>
+<p>I aim to strengthen my photography, event coverage, videography and visual storytelling skills and grow as a professional photographer.</p>
+</div>
+<div class="card">
+<h3>Research & Communication</h3>
+<p>Developing legal research, critical thinking, public speaking, presentation and communication skills.</p>
+</div>
+<div class="card">
+<h3>Professional Growth</h3>
+<p>Building practical experience through teamwork, administrative responsibilities and extracurricular activities.</p>
+</div>
+</div>
 </section>
 
-<section id="goals"><div class="section-head"><span class="num">06 /</span><h2>Career Goals</h2></div>
-<p class="lead">My ambition is to become a knowledgeable, ethical and successful lawyer through continuous learning and professional development.</p><p class="muted">Alongside my legal career, I aim to strengthen my photography and creative media skills and become a professional photographer.</p></section>
+<section class="container" id="achievements">
+<div class="section-head">
+<div class="eyebrow">04 — ACTIVITIES & DEVELOPMENT</div>
+<h2>Achievements & Certificates</h2>
+</div>
+<div class="card">
+<h3>Member — DIU Model United Nations Association (DIUMUNA)</h3>
+<p>Interested in diplomacy, international relations and global affairs. Developing research, negotiation, debate and public speaking skills.</p>
+</div>
+<div class="card">
+<h3>Administrative Experience</h3>
+<p>University Transport Office — 6 Months</p>
+<p>Assisted with administrative tasks, data entry, Microsoft Excel and record management.</p>
+</div>
+<div class="card">
+<h3>Academic Certificates</h3>
+<p>SSC (2020) and HSC (2022) from Shamsul Haque Khan School & College.</p>
+<p>Additional certificates and achievements can be added to this section.</p>
+</div>
+<div class="card">
+<h3>Skills & Interests</h3>
+<p>
+<span class="tag">Legal Research</span>
+<span class="tag">Photography</span>
+<span class="tag">Event Photography</span>
+<span class="tag">Videography</span>
+<span class="tag">Microsoft Excel</span>
+<span class="tag">Data Entry</span>
+<span class="tag">Canva</span>
+<span class="tag">Video Editing</span>
+<span class="tag">Content Writing</span>
+<span class="tag">Public Speaking</span>
+<span class="tag">Teamwork</span>
+<span class="tag">Time Management</span>
+</p>
+</div>
+</section>
 
-<section id="philosophy"><div class="section-head"><span class="num">07 /</span><h2>My Philosophy</h2></div><p class="quote">“I believe that success comes from curiosity, consistency, and the courage to explore new opportunities. Every experience is a chance to learn, improve, and create something meaningful.”</p></section>
+<section class="container" id="resume">
+<div class="section-head">
+<div class="eyebrow">05 — MY DOCUMENT</div>
+<h2>Resume</h2>
+</div>
+<div class="card">
+<h3>Madia Hossain Riya — Curriculum Vitae</h3>
+<p>View or download my professional resume for academic and career information.</p>
+<a class="btn" href="Madia_Hossain_Riya_CV.pdf" target="_blank">VIEW RESUME</a>
+<a class="btn outline" href="Madia_Hossain_Riya_CV.pdf" download>DOWNLOAD PDF</a>
+</div>
+</section>
 
-<section id="contact"><div class="section-head"><span class="num">08 /</span><h2>Let's Connect</h2></div><p class="lead">For academic, professional or creative opportunities, feel free to get in touch.</p><div class="contact"><a href="mailto:Madiahossain964@gmail.com">Madiahossain964@gmail.com</a><span class="muted">Bangladesh</span></div><p class="muted" style="font-size:13px;margin-top:22px">Phone and LinkedIn details can be added whenever you are ready.</p><div class="actions"><a class="btn primary" href="Madia_Hossain_Riya_CV.pdf" download>DOWNLOAD MY CV</a><a class="btn" href="mailto:Madiahossain964@gmail.com">EMAIL ME</a></div></section>
+<section class="container" id="contact">
+<div class="section-head">
+<div class="eyebrow">06 — CONTACT</div>
+<h2>Let's Connect</h2>
+</div>
+<div class="card">
+<p><strong>Name:</strong> Madia Hossain Riya</p>
+<p><strong>Email:</strong> madiahossain964@gmail.com</p>
+<p><strong>Location:</strong> Bangladesh</p>
+<p><strong>Languages:</strong> Bangla and English</p>
+<a class="btn" href="mailto:madiahossain964@gmail.com">SEND EMAIL</a>
+</div>
+</section>
 </main>
-<footer class="wrap"><span>© <span id="year"></span> MADIA HOSSAIN RIYA</span><span>LEARNING · CREATING · GROWING</span></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body></html>
+
+<footer>
+<p>MADIA HOSSAIN RIYA | LEARNING · CREATING · GROWING</p>
+<p>© <span id="year"></span> Madia Hossain Riya. All Rights Reserved.</p>
+</footer>
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
